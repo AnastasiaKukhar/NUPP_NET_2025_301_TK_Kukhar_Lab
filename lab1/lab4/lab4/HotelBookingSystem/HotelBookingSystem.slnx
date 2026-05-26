@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="HotelBokingSystem.Tests/HotelBokingSystem.Tests.csproj" Id="8d508e87-d804-4f53-870c-573200c92c4b" />
+  <Project Path="HotelBookingSystem.Common/HotelBookingSystem.Common.csproj" />
+  <Project Path="HotelBookingSystem.Console/HotelBookingSystem.Console.csproj" />
+  <Project Path="HotelBookingSystem.Infrastructure/HotelBookingSystem.Infrastructure.csproj" Id="aab7d539-b981-4213-9eeb-ae954205ba9d" />
+  <Project Path="HotelBookingSystem.MVC/HotelBookingSystem.MVC.csproj" Id="33defcb1-58de-4d44-b5a8-fb8fa15745dc" />
+  <Project Path="HotelBookingSystem.REST/HotelBookingSystem.REST.csproj" Id="c4b7fddf-2dbd-463c-ac06-3462ab54cc0d" />
+</Solution>
