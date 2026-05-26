@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="HotelBookingSystem.Common/HotelBookingSystem.Common.csproj" />
+  <Project Path="HotelBookingSystem.Console/HotelBookingSystem.Console.csproj" />
+  <Project Path="HotelBookingSystem/HotelBookingSystem.csproj" />
+</Solution>
