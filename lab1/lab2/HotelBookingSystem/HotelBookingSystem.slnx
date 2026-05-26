@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="HotelBokingSystem.Tests/HotelBokingSystem.Tests.csproj" Id="8d508e87-d804-4f53-870c-573200c92c4b" />
+  <Project Path="HotelBookingSystem.Common/HotelBookingSystem.Common.csproj" />
+  <Project Path="HotelBookingSystem.Console/HotelBookingSystem.Console.csproj" />
+  <Project Path="HotelBookingSystem/HotelBookingSystem.csproj" />
+</Solution>
